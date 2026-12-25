@@ -1,26 +1,31 @@
-name: Generate Snake
+name: Contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # runs every day at midnight UTC
-  workflow_dispatch:      # allows manual runs
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v3
-
-      - name: Generate GitHub Contribution Snake
+      - name: Draw the snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Themydee
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
+            dist/snake-light.svg?color_snake=#15161A&color_dots=#EBEDF0,#FFE79A,#FFC61A,#D99A00,#8A5F00
+            dist/snake-dark.svg?color_snake=#F0F0F0&color_dots=#1C2128,#5C4300,#9A7000,#D99E00,#FFC61A
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
