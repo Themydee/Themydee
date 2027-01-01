@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Temidayo Akanbi-Bello, building from Lagos, Nigeria" />
-</p>
 
 <h1 align="center">Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="" /> I'm Temi</h1>
 <h3 align="center">🚀 Fullstack Engineer 😎</h3>
@@ -19,29 +16,9 @@
 
 <!-- Trophies -->
 <p align="center">
-  <img src="./assets/trophies/contributions.svg" width="130" alt="Over 4,400 contributions" />
-  <img src="./assets/trophies/streak.svg" width="130" alt="Longest streak: 48 days" />
-  <img src="./assets/trophies/pull-shark.svg" width="130" alt="Pull Shark x3" />
-  <img src="./assets/trophies/pair.svg" width="130" alt="Pair Extraordinaire x2" />
-  <img src="./assets/trophies/quickdraw.svg" width="130" alt="Quickdraw" />
-  <img src="./assets/trophies/yolo.svg" width="130" alt="YOLO" />
-</p>
-
----
-
-<h3 align="center">💼 What I'm Building</h3>
-
-<p align="center">
-  <a href="https://www.swiftwingsjet.com"><img src="./assets/projects/swiftwings-jet.svg" width="410" alt="SwiftWings Jet: Private jet charter and travel booking platform. Next.js, Express, MongoDB. Live." /></a>
-  <img src="./assets/projects/tripsavo.svg" width="410" alt="Tripsavo: Flight search on Amadeus, with hotels on the way. Next.js, Node.js, Amadeus. Live." />
-  <a href="https://www.oriyoninternational.com"><img src="./assets/projects/eewyla.svg" width="410" alt="EEWYLA portal: Applications, lessons, quizzes and attendance for trainees. TypeScript, PostgreSQL, AWS. Live." /></a>
-  <a href="https://github.com/Themydee/A-Hybrid-Monolithic-Microservice-Architecture-Design"><img src="./assets/projects/hybrid-auth.svg" width="410" alt="Hybrid Authorization: My thesis: one policy set enforced in every service. NestJS, OPA, RabbitMQ. Built." /></a>
-  <img src="./assets/projects/swiftwings-erp.svg" width="410" alt="SwiftWings ERP: Charter operations, finance, people and CRM in one place. Next.js, Express, MongoDB. Building." />
-  <img src="./assets/projects/restaurant-pos.svg" width="410" alt="Restaurant POS: Online ordering, till and kitchen for five outlets. NestJS, React, Drizzle. Building." />
-  <img src="./assets/projects/cleo.svg" width="410" alt="Cleo: AI WhatsApp bot that takes orders for a cake business. NestJS, Claude API, Redis. Built." />
-  <img src="./assets/projects/oriyon-mobile.svg" width="410" alt="Oriyon Mobile: Lessons, check-in and support for trainees on their phones. React Native, Expo. Building." />
-  <img src="./assets/projects/rumer.svg" width="410" alt="Rumer: Marketplace I took over, moving to a new database and server. Next.js, Neon, Drizzle. Building." />
-  <img src="./assets/projects/industrialise-africa.svg" width="410" alt="Industrialise Africa: Membership community with tiered content and payments. Next.js, Drizzle, Neon. Built." />
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://trophy.ryglcloud.net/?username=themydee&theme=discord&no-frame=true&margin-w=15&margin-h=15&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A" alt="GitHub Trophies"/>
+  </a>
 </p>
 
 ---
@@ -77,8 +54,8 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Themydee/Themydee/output/stats.svg" width="410" alt="My GitHub stats" />
-  <img src="https://raw.githubusercontent.com/Themydee/Themydee/output/top-langs.svg" width="410" alt="My most used languages" />
+  <img src="https://raw.githubusercontent.com/Themydee/Themydee/output/stats.svg" height="180" alt="My GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Themydee/Themydee/output/top-langs.svg" height="180" alt="My most used languages" />
 </p>
 
 <p align="center">
