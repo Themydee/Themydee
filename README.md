@@ -22,7 +22,7 @@
 <!-- Trophies -->
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=themydee&theme=discord&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=6" alt="GitHub Trophies"/>
+    <img src="https://trophy.ryglcloud.net/?username=themydee&theme=discord&no-frame=true&margin-w=15&margin-h=15&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A" alt="GitHub Trophies"/>
   </a>
 </p>
 
@@ -59,8 +59,8 @@
 ### 📊 GitHub Stats  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Themydee&show_icons=true&theme=tokyonight" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Themydee&layout=compact&theme=tokyonight" height="180em" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Themydee&show_icons=true&theme=tokyonight&include_all_commits=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Themydee&layout=compact&theme=tokyonight" height="180" alt="Most Used Languages" />
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=themydee&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" height="200em" />
+  <img src="https://github-contribution-card.vercel.app/api?username=themydee&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" height="200" alt="Top Contributed Repositories" />
 </p>
 
 ---
